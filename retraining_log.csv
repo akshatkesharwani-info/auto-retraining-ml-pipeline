@@ -1,0 +1,5 @@
+batch,max_psi,champion,champion_acc,acc_drop,drift_found,accuracy_bad,retrained,challenger_acc,decision
+1,0.013,v1,0.7904,0.0167,False,False,False,,keep champion (no problem found)
+2,2.197,v1,0.7835,0.0236,True,False,True,0.8007,PROMOTED v2 (challenger better)
+3,0.011,v2,0.7457,0.0614,False,True,True,0.8351,PROMOTED v3 (challenger better)
+4,1.141,v3,0.8385,-0.0314,True,False,True,0.8488,PROMOTED v4 (challenger better)
